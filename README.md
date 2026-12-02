@@ -6,7 +6,10 @@ language(s). Fully offline: all data is bundled as static JSON, no
 external lookups at runtime. Available in English, Danish, German,
 French, and Spanish.
 
-[![Tests](https://github.com/andlo/ovos-skill-geography/actions/workflows/test.yml/badge.svg)](https://github.com/andlo/ovos-skill-geography/actions/workflows/test.yml)
+It is made for [Emkay](https://github.com/emkay-voice/emkay), OpenVoiceOS in
+the browser, and works on any [OpenVoiceOS](https://openvoiceos.org).
+
+[![Build](https://github.com/emkay-voice/ovos-skill-geography/actions/workflows/publish.yml/badge.svg)](https://github.com/emkay-voice/ovos-skill-geography/actions/workflows/publish.yml)
 [![PyPI version](https://img.shields.io/pypi/v/ovos-skill-geography.svg)](https://pypi.org/project/ovos-skill-geography/)
 
 - [Facts](#facts)
@@ -54,7 +57,7 @@ French, and Spanish.
 ## A utility skill, not an educational one
 
 This provides FACTS on demand - it doesn't quiz or teach.
-[ovos-skill-geography-practice](https://github.com/andlo/ovos-skill-geography-practice)
+[ovos-skill-geography-practice](https://github.com/emkay-voice/ovos-skill-geography-practice)
 depends on this package directly (imports its data and lookup
 functions) for its quiz mode, the same relationship
 `ovos-skill-unit-practice` has with `ovos-skill-convert`.
@@ -110,3 +113,7 @@ See [DEVELOPMENT.md](DEVELOPMENT.md).
 
 ## Tags
 #geography #reference #capitals #countries
+
+## Licence
+
+Apache-2.0

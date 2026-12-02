@@ -71,7 +71,7 @@ to hand us properly, not a second implementation of intent parsing.
 ## The data pipeline (data/build_data.py)
 
 One-off script, not part of the shipped skill (`pip install babel
-pycountry` separately - not in `requirements.txt`). Regenerates
+pycountry` separately - not in `pyproject.toml`). Regenerates
 `data/countries.json` and every `locale/*/*.json` name file from
 scratch.
 
@@ -124,11 +124,10 @@ directly. Good fit for OVOS Translate contributions.
 
 ## Setup
 ```bash
-git clone https://github.com/andlo/ovos-skill-geography.git
+git clone https://github.com/emkay-voice/ovos-skill-geography.git
 cd ovos-skill-geography
 python3 -m venv .venv && source .venv/bin/activate
-pip install -e .
-pip install -r requirements-test.txt
+pip install -e ".[test]"
 ```
 
 ## Running tests
@@ -142,23 +141,18 @@ used). `tests/test_lookup_functions.py` covers the public reuse
 surface directly - the functions `geography-practice` imports.
 `tests/test_facts.py` covers the 6 intent handlers.
 
-## Versioning
+## Versioning and releasing
 
-`version.py` follows `VERSION_MAJOR.VERSION_MINOR.VERSION_BUILD[aVERSION_ALPHA]`,
-same convention as the rest of this project family.
+The version is `version` in `pyproject.toml` (PEP 440: `0.1.0a1`, `0.1.0`).
+Pushing a tag `vX.Y.Z` that matches it runs the tests, builds the wheel,
+publishes it to PyPI (trusted publishing) and makes a GitHub release with the
+commits since the previous tag - see `.github/workflows/publish.yml`.
 
-## Releasing
-
-Releases are tag-triggered (`v*`):
 ```bash
-git add version.py
-git commit -m "chore: bump version to 0.0.X"
-git tag vX.Y.Z
+git commit -am "0.1.0a2"
+git tag v0.1.0a2
 git push && git push --tags
 ```
-Triggers `.github/workflows/test.yml` then `.github/workflows/publish.yml`
-(PyPI via trusted publishing - needs a one-time per-package browser
-setup on PyPI before the first tagged release).
 
 ## Style / conventions
 

@@ -1,3 +1,0 @@
-# No special runtime dependencies - country/capital/region/currency/
-# language data is bundled as static JSON (see data/), no external
-# lookups or parsing libraries needed at runtime.

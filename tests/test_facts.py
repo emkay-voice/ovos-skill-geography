@@ -1,5 +1,24 @@
+# Copyright 2026 emkay-voice
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
 """Tests for the 6 facts intent handlers, en-us locale."""
 from unittest.mock import MagicMock
+
+def _cased(lang):
+    """locale folder name for a lang tag: en-us -> en-US."""
+    a, _, b = lang.partition("-")
+    return f"{a}-{b.upper()}" if b else a
 
 
 def _msg(**data):
@@ -111,8 +130,8 @@ def test_about_country_needs_a_known_country():
     from pathlib import Path
     loc = Path(__file__).resolve().parents[1] / "locale"
     for lang in ("en-us", "da-dk", "de-de", "es-es", "fr-fr"):
-        words = (loc / lang / "Country.voc").read_text(encoding="utf-8").split("\n")
+        words = (loc / _cased(lang) / "Country.voc").read_text(encoding="utf-8").split("\n")
         assert len([w for w in words if w]) >= 190, lang          # 194 countries
-        assert (loc / lang / "AboutCountry.voc").exists(), lang
-        assert not (loc / lang / "about_country.intent").exists(), lang
-    assert "frankrig" in (loc / "da-dk" / "Country.voc").read_text(encoding="utf-8")
+        assert (loc / _cased(lang) / "AboutCountry.voc").exists(), lang
+        assert not (loc / _cased(lang) / "about_country.intent").exists(), lang
+    assert "frankrig" in (loc / _cased("da-dk") / "Country.voc").read_text(encoding="utf-8")

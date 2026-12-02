@@ -1,3 +1,17 @@
+# Copyright 2026 emkay-voice
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
 """Writes the Adapt vocabulary for "tell me about <country>" in every locale.
 
 "tell me about {country}" as a Padatious template matched anything after
@@ -17,6 +31,12 @@ from pathlib import Path
 
 LOCALE = Path(__file__).resolve().parents[1] / "locale"
 
+
+def _cased(lang):
+    """locale folder name for a lang tag: en-us -> en-US."""
+    a, _, b = lang.partition("-")
+    return f"{a}-{b.upper()}" if b else a
+
 # the phrases, without {country}; first written from the old about_country.intent
 PHRASES = {
     "da-dk": ["fortæl mig om", "hvad ved du om"],
@@ -28,11 +48,11 @@ PHRASES = {
 }
 
 for lang, phrases in PHRASES.items():
-    loc = LOCALE / lang
+    loc = LOCALE / _cased(lang)
     # a language without its own names uses English's, as resolve_country does
     source = loc / "country_names.json"
     if not source.exists():
-        source = LOCALE / "en-us" / "country_names.json"
+        source = LOCALE / "en-US" / "country_names.json"
     names = json.loads(source.read_text(encoding="utf-8"))
     words = []
     # only the countries: keys are cca3 codes ("DNK"); "_comment" and the

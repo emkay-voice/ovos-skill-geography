@@ -1,3 +1,17 @@
+# Copyright 2026 emkay-voice
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
 """Data-prep script (NOT part of the shipped skill) - fetches
 mledoze/countries, filters to independent UN member states, and
 writes the trimmed core dataset plus per-locale name files (country,
@@ -6,9 +20,17 @@ not a build-time dependency. Needs `pip install babel pycountry`
 separately - not in requirements.txt."""
 import json
 import subprocess
+from pathlib import Path
 
 import pycountry
 from babel import Locale
+
+REPO = Path(__file__).resolve().parents[1]
+
+def _cased(lang):
+    """locale folder name for a lang tag: en-us -> en-US."""
+    a, _, b = lang.partition("-")
+    return f"{a}-{b.upper()}" if b else a
 
 subprocess.run(["curl", "-sL",
     "https://cdn.jsdelivr.net/gh/mledoze/countries@master/countries.json",
@@ -39,7 +61,7 @@ for c in sorted(un, key=lambda c: c["cca3"]):
         "languages": sorted(c.get("languages", {}).keys()),
     })
 
-with open("/home/andlo/ovos-skill-geography/data/countries.json", "w", encoding="utf-8") as f:
+with open(str(REPO / "data" / "countries.json"), "w", encoding="utf-8") as f:
     json.dump(core, f, ensure_ascii=False, indent=2)
 
 print("core dataset written:", len(core), "countries")
@@ -61,7 +83,7 @@ for lang, locale_code in [("da-dk", "da"), ("de-de", "de"), ("fr-fr", "fr"), ("e
         country_names[lang][cca3] = loc.territories[cca2]
 
 for lang, names in country_names.items():
-    with open(f"/home/andlo/ovos-skill-geography/locale/{lang}/country_names.json", "w", encoding="utf-8") as f:
+    with open(f"{REPO}/locale/{_cased(lang)}/country_names.json", "w", encoding="utf-8") as f:
         json.dump({
             "_notes": ["cca3 country code -> localized country name.",
                        "en-us from mledoze/countries name.common; da-dk/de-de/fr-fr/es-es from Unicode CLDR territory names (via babel) - confirmed full coverage of all 194 countries."],
@@ -143,10 +165,10 @@ SUBREGION_NAMES["es-es"] = {
 }
 
 for lang in ["en-us", "da-dk", "de-de", "fr-fr", "es-es"]:
-    with open(f"/home/andlo/ovos-skill-geography/locale/{lang}/region_names.json", "w", encoding="utf-8") as f:
+    with open(f"{REPO}/locale/{_cased(lang)}/region_names.json", "w", encoding="utf-8") as f:
         json.dump({"_notes": ["region name -> localized form. Hand-translated (only 5 regions)."],
                    **REGION_NAMES[lang]}, f, ensure_ascii=False, indent=2, sort_keys=True)
-    with open(f"/home/andlo/ovos-skill-geography/locale/{lang}/subregion_names.json", "w", encoding="utf-8") as f:
+    with open(f"{REPO}/locale/{_cased(lang)}/subregion_names.json", "w", encoding="utf-8") as f:
         json.dump({"_notes": ["subregion name -> localized form. Hand-translated (only 23 subregions)."],
                    **SUBREGION_NAMES[lang]}, f, ensure_ascii=False, indent=2, sort_keys=True)
 print("region_names.json / subregion_names.json written for all 5 locales")
@@ -204,7 +226,7 @@ for lang in ["en-us", "da-dk", "de-de", "fr-fr", "es-es"]:
         cca3 = c["cca3"]
         localized = overrides.get(cca3, capitals[0] if capitals else None)
         names[cca3] = {"primary": localized, "all": capitals}
-    with open(f"/home/andlo/ovos-skill-geography/locale/{lang}/capital_names.json", "w", encoding="utf-8") as f:
+    with open(f"{REPO}/locale/{_cased(lang)}/capital_names.json", "w", encoding="utf-8") as f:
         json.dump({
             "_notes": [
                 "cca3 -> {primary: localized capital name, all: every capital this country has}.",
@@ -237,7 +259,7 @@ for lang, locale_code in [("da-dk", "da"), ("de-de", "de"), ("fr-fr", "fr"), ("e
         currency_names[lang][code] = loc.currencies.get(code) or code
 
 for lang, names in currency_names.items():
-    with open(f"/home/andlo/ovos-skill-geography/locale/{lang}/currency_names.json", "w", encoding="utf-8") as f:
+    with open(f"{REPO}/locale/{_cased(lang)}/currency_names.json", "w", encoding="utf-8") as f:
         json.dump({
             "_notes": ["ISO 4217 currency code -> localized name, via Unicode CLDR (babel). "
                        "142 of 145 codes covered; the rest fall back to the raw ISO code."],
@@ -283,7 +305,7 @@ for lang, locale_code in [("en-us", "en"), ("da-dk", "da"), ("de-de", "de"), ("f
         language_names[lang][code] = name
 
 for lang, names in language_names.items():
-    with open(f"/home/andlo/ovos-skill-geography/locale/{lang}/language_names.json", "w", encoding="utf-8") as f:
+    with open(f"{REPO}/locale/{_cased(lang)}/language_names.json", "w", encoding="utf-8") as f:
         json.dump({
             "_notes": ["ISO 639-3 language code -> localized name, via Unicode CLDR (babel) + "
                        "pycountry for 639-3-to-639-1 mapping. ~120 of 139 codes covered; the "

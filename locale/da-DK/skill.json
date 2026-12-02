@@ -1,10 +1,10 @@
 {
-  "skill_id": "ovos-skill-geography.andlo",
-  "source": "https://github.com/andlo/ovos-skill-geography",
+  "skill_id": "ovos-skill-geography.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-geography",
   "package_name": "ovos-skill-geography",
   "pip_spec": "ovos-skill-geography",
   "license": "Apache-2.0",
-  "author": "andlo",
+  "author": "emkay-voice",
   "name": "Geografi",
   "description": "Geografiske fakta - hovedstæder, kontinenter, grænser, areal, valuta og sprog for 194 FN-medlemslande. Fuldstændig offline.",
   "examples": [
@@ -20,7 +20,8 @@
     "geografi",
     "opslag",
     "hovedstæder",
-    "lande"
+    "lande",
+    "emkay"
   ],
-  "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-geography/main/icon.png"
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geography/main/icon.png"
 }
