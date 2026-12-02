@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-geography.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-geography",
+  "package_name": "ovos-skill-geography",
+  "pip_spec": "ovos-skill-geography",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Aardrijkskunde",
+  "description": "Feiten over aardrijkskunde - hoofdsteden, werelddelen, grenzen, oppervlakte, munteenheid en talen van de 194 lidstaten van de VN. Volledig offline.",
+  "examples": [
+    "wat is de hoofdstad van Frankrijk",
+    "in welk werelddeel ligt Kenia",
+    "welke landen grenzen aan Duitsland",
+    "hoe groot is Brazilië",
+    "welke munt gebruikt Japan",
+    "vertel me over Afghanistan"
+  ],
+  "tags": [
+    "geography",
+    "reference",
+    "capitals",
+    "countries",
+    "information",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geography/main/icon.png"
+}

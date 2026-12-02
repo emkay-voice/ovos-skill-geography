@@ -27,7 +27,6 @@
   "CNY": "Renminbi Yuan",
   "COP": "Kolumbianischer Peso",
   "CRC": "Costa-Rica-Colón",
-  "CUC": "Kubanischer Peso (konvertibel)",
   "CUP": "Kubanischer Peso",
   "CVE": "Cabo-Verde-Escudo",
   "CZK": "Tschechische Krone",
@@ -143,7 +142,7 @@
   "YER": "Jemen-Rial",
   "ZAR": "Südafrikanischer Rand",
   "ZMW": "Kwacha",
-  "ZWB": "ZWB",
+  "ZWG": "Simbabwe-Gold",
   "_notes": [
     "ISO 4217 currency code -> localized name, via Unicode CLDR (babel). 142 of 145 codes covered; the rest fall back to the raw ISO code."
   ]

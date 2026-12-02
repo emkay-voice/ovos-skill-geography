@@ -195,6 +195,6 @@
   "ZWE": "Zimbabue",
   "_notes": [
     "cca3 country code -> localized country name.",
-    "en-us from mledoze/countries name.common; da-dk/de-de/fr-fr/es-es from Unicode CLDR territory names (via babel) - confirmed full coverage of all 194 countries."
+    "en-us from mledoze/countries name.common; the others from Unicode CLDR territory names (via babel) - confirmed full coverage of all 194 countries."
   ]
 }

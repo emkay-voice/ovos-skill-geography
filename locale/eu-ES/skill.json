@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-skill-geography.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-geography",
+  "package_name": "ovos-skill-geography",
+  "pip_spec": "ovos-skill-geography",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Geografia",
+  "description": "Geografiako datuak - NBEko 194 estatu kideen hiriburuak, kontinenteak, mugak, azalera, moneta eta hizkuntzak. Konexiorik gabe.",
+  "examples": [
+    "zein da Frantzia herrialdearen hiriburua",
+    "zein kontinentetan dago Kenya",
+    "zein herrialderekin du muga Alemania herrialdeak",
+    "zein handia da Brasil",
+    "zein moneta erabiltzen du Japonia herrialdeak"
+  ],
+  "tags": [
+    "geography",
+    "reference",
+    "capitals",
+    "countries",
+    "information",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geography/main/icon.png"
+}

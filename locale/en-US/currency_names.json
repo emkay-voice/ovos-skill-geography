@@ -27,7 +27,6 @@
   "CNY": "Chinese Yuan",
   "COP": "Colombian Peso",
   "CRC": "Costa Rican Colón",
-  "CUC": "Cuban Convertible Peso",
   "CUP": "Cuban Peso",
   "CVE": "Cape Verdean Escudo",
   "CZK": "Czech Koruna",
@@ -60,7 +59,7 @@
   "JOD": "Jordanian Dinar",
   "JPY": "Japanese Yen",
   "KES": "Kenyan Shilling",
-  "KGS": "Kyrgystani Som",
+  "KGS": "Kyrgyz Som",
   "KHR": "Cambodian Riel",
   "KID": "KID",
   "KMF": "Comorian Franc",
@@ -143,7 +142,7 @@
   "YER": "Yemeni Rial",
   "ZAR": "South African Rand",
   "ZMW": "Zambian Kwacha",
-  "ZWB": "ZWB",
+  "ZWG": "Zimbabwean Gold",
   "_notes": [
     "ISO 4217 currency code -> localized name, via Unicode CLDR (babel). 142 of 145 codes covered; the rest fall back to the raw ISO code."
   ]

@@ -1,0 +1,29 @@
+{
+  "Australia and New Zealand": "Australia e Nuova Zelanda",
+  "Caribbean": "Caraibi",
+  "Central America": "America centrale",
+  "Central Asia": "Asia centrale",
+  "Central Europe": "Europa centrale",
+  "Eastern Africa": "Africa orientale",
+  "Eastern Asia": "Asia orientale",
+  "Eastern Europe": "Europa orientale",
+  "Melanesia": "Melanesia",
+  "Micronesia": "Micronesia",
+  "Middle Africa": "Africa centrale",
+  "North America": "America del Nord",
+  "Northern Africa": "Africa settentrionale",
+  "Northern Europe": "Europa settentrionale",
+  "Polynesia": "Polinesia",
+  "South America": "America del Sud",
+  "South-Eastern Asia": "Asia sudorientale",
+  "Southeast Europe": "Europa sudorientale",
+  "Southern Africa": "Africa australe",
+  "Southern Asia": "Asia meridionale",
+  "Southern Europe": "Europa meridionale",
+  "Western Africa": "Africa occidentale",
+  "Western Asia": "Asia occidentale",
+  "Western Europe": "Europa occidentale",
+  "_notes": [
+    "subregion name -> localized form. Hand-translated (only 23 subregions)."
+  ]
+}

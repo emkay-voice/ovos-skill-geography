@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-geography.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-geography",
+  "package_name": "ovos-skill-geography",
+  "pip_spec": "ovos-skill-geography",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Xeografía",
+  "description": "Datos de xeografía - capitais, continentes, fronteiras, superficie, moeda e linguas dos 194 estados membros da ONU. Totalmente sen conexión.",
+  "examples": [
+    "cal é a capital de Francia",
+    "en que continente está Kenya",
+    "que países fan fronteira con Alemaña",
+    "que grande é o Brasil",
+    "que moeda usa Xapón",
+    "fálame de Afganistán"
+  ],
+  "tags": [
+    "geography",
+    "reference",
+    "capitals",
+    "countries",
+    "information",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geography/main/icon.png"
+}

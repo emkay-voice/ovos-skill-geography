@@ -1,0 +1,29 @@
+{
+  "Australia and New Zealand": "Australia eta Zeelanda Berria",
+  "Caribbean": "Karibea",
+  "Central America": "Erdialdeko Amerika",
+  "Central Asia": "Erdialdeko Asia",
+  "Central Europe": "Erdialdeko Europa",
+  "Eastern Africa": "Ekialdeko Afrika",
+  "Eastern Asia": "Ekialdeko Asia",
+  "Eastern Europe": "Ekialdeko Europa",
+  "Melanesia": "Melanesia",
+  "Micronesia": "Mikronesia",
+  "Middle Africa": "Erdialdeko Afrika",
+  "North America": "Ipar Amerika",
+  "Northern Africa": "Iparraldeko Afrika",
+  "Northern Europe": "Iparraldeko Europa",
+  "Polynesia": "Polinesia",
+  "South America": "Hego Amerika",
+  "South-Eastern Asia": "Hego-ekialdeko Asia",
+  "Southeast Europe": "Hego-ekialdeko Europa",
+  "Southern Africa": "Afrika hegoaldea",
+  "Southern Asia": "Hegoaldeko Asia",
+  "Southern Europe": "Hegoaldeko Europa",
+  "Western Africa": "Mendebaldeko Afrika",
+  "Western Asia": "Mendebaldeko Asia",
+  "Western Europe": "Mendebaldeko Europa",
+  "_notes": [
+    "subregion name -> localized form. Hand-translated (only 23 subregions)."
+  ]
+}

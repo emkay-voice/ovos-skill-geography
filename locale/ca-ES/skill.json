@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-geography.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-geography",
+  "package_name": "ovos-skill-geography",
+  "pip_spec": "ovos-skill-geography",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Geografia",
+  "description": "Dades de geografia - capitals, continents, fronteres, superfície, moneda i llengües dels 194 estats membres de l'ONU. Totalment fora de línia.",
+  "examples": [
+    "quina és la capital de França",
+    "a quin continent és Kenya",
+    "quins països fan frontera amb Alemanya",
+    "que gran és el Brasil",
+    "quina moneda fa servir el Japó",
+    "parla'm de l'Afganistan"
+  ],
+  "tags": [
+    "geography",
+    "reference",
+    "capitals",
+    "countries",
+    "information",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geography/main/icon.png"
+}

@@ -3,8 +3,9 @@
 Geography facts for the 194 independent UN member states - capital,
 continent/region, land borders, area, currency, and official
 language(s). Fully offline: all data is bundled as static JSON, no
-external lookups at runtime. Available in English, Danish, German,
-French, and Spanish.
+external lookups at runtime. Available in all of Emkay's languages:
+English, Danish, German, Spanish, French, Italian, Dutch, Portuguese
+(Brazil and Portugal), Catalan, Galician and Basque.
 
 It is made for [Emkay](https://github.com/emkay-voice/emkay), OpenVoiceOS in
 the browser, and works on any [OpenVoiceOS](https://openvoiceos.org).

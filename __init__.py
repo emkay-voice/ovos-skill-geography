@@ -57,6 +57,12 @@ ARTICLE_PREFIXES = {
     "fr-fr": ["l'", "la ", "le ", "les "],
     "de-de": ["der ", "die ", "das "],
     "es-es": ["el ", "la ", "los ", "las "],
+    "it-it": ["l'", "il ", "lo ", "la ", "i ", "gli ", "le "],
+    "nl-nl": ["de ", "het "],
+    "pt-br": ["o ", "a ", "os ", "as "],
+    "pt-pt": ["o ", "a ", "os ", "as "],
+    "ca-es": ["l'", "el ", "la ", "els ", "les "],
+    "gl-es": ["o ", "a ", "os ", "as "],
 }
 
 
@@ -296,6 +302,52 @@ CQ_PATTERNS = {
         ("en qué continente se encuentra ", "", "continent"),
         ("háblame de ", "", "about"),
         ("qué sabes sobre ", "", "about"),
+    ],
+    "it-it": [
+        ("qual è la capitale di ", "", "capital"),
+        ("qual è la capitale del ", "", "capital"),
+        ("qual è la capitale della ", "", "capital"),
+        ("in quale continente si trova ", "", "continent"),
+        ("parlami di ", "", "about"),
+        ("cosa sai di ", "", "about"),
+    ],
+    "nl-nl": [
+        ("wat is de hoofdstad van ", "", "capital"),
+        ("hoe heet de hoofdstad van ", "", "capital"),
+        ("in welk werelddeel ligt ", "", "continent"),
+        ("op welk continent ligt ", "", "continent"),
+        ("vertel me over ", "", "about"),
+        ("wat weet je over ", "", "about"),
+    ],
+    "pt-br": [
+        ("qual é a capital de ", "", "capital"),
+        ("qual é a capital do ", "", "capital"),
+        ("qual é a capital da ", "", "capital"),
+        ("em que continente fica ", "", "continent"),
+        ("me fale sobre ", "", "about"),
+        ("o que você sabe sobre ", "", "about"),
+    ],
+    "pt-pt": [
+        ("qual é a capital de ", "", "capital"),
+        ("qual é a capital do ", "", "capital"),
+        ("qual é a capital da ", "", "capital"),
+        ("em que continente fica ", "", "continent"),
+        ("fala-me de ", "", "about"),
+        ("o que sabes sobre ", "", "about"),
+    ],
+    "ca-es": [
+        ("quina és la capital de ", "", "capital"),
+        ("quina és la capital del ", "", "capital"),
+        ("a quin continent és ", "", "continent"),
+        ("parla'm de ", "", "about"),
+        ("què saps de ", "", "about"),
+    ],
+    "gl-es": [
+        ("cal é a capital de ", "", "capital"),
+        ("cal é a capital do ", "", "capital"),
+        ("en que continente está ", "", "continent"),
+        ("fálame de ", "", "about"),
+        ("que sabes de ", "", "about"),
     ],
 }
 

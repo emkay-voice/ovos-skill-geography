@@ -14,9 +14,12 @@
 
 """Data-integrity tests for CORE_DATA and the per-locale name files
 (country, region, subregion, capital, currency, language)."""
+from pathlib import Path
+
 import pytest
 
-LOCALES = ["en-us", "da-dk", "de-de", "fr-fr", "es-es"]
+# every language with a skill.json (kab is a partial, community one)
+LOCALES = sorted(p.parent.name.lower() for p in (Path(__file__).resolve().parents[1] / "locale").glob("*/skill.json"))
 
 
 def test_core_data_has_194_un_member_states():

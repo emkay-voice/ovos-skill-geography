@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-geography.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-geography",
+  "package_name": "ovos-skill-geography",
+  "pip_spec": "ovos-skill-geography",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Geografia",
+  "description": "Fatti di geografia - capitali, continenti, confini, superficie, valuta e lingue dei 194 stati membri dell'ONU. Completamente offline.",
+  "examples": [
+    "qual è la capitale della Francia",
+    "in quale continente si trova il Kenya",
+    "quali paesi confinano con la Germania",
+    "quanto è grande il Brasile",
+    "quale valuta usa il Giappone",
+    "parlami dell'Afghanistan"
+  ],
+  "tags": [
+    "geography",
+    "reference",
+    "capitals",
+    "countries",
+    "information",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geography/main/icon.png"
+}

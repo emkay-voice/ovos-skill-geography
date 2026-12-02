@@ -929,7 +929,6 @@
     "borders": [],
     "area": 109884,
     "currencies": [
-      "CUC",
       "CUP"
     ],
     "languages": [
@@ -1468,7 +1467,7 @@
     "cca3": "GNQ",
     "cca2": "GQ",
     "capital": [
-      "Malabo"
+      "Ciudad de la Paz"
     ],
     "region": "Africa",
     "subregion": "Middle Africa",
@@ -4203,7 +4202,7 @@
       "JPY",
       "USD",
       "ZAR",
-      "ZWB"
+      "ZWG"
     ],
     "languages": [
       "bwg",

@@ -46,6 +46,13 @@ PHRASES = {
     "es-es": ["háblame de", "qué sabes sobre"],
     "fr-fr": ["parle-moi de", "que sais-tu sur"],
     "kab": ["ini-yi-d kra ɣef", "dacu i tessneḍ ɣef"],
+    "it-it": ["parlami di", "cosa sai di", "dimmi qualcosa su"],
+    "nl-nl": ["vertel me over", "wat weet je over"],
+    "pt-br": ["me fale sobre", "o que você sabe sobre", "fale-me de"],
+    "pt-pt": ["fala-me de", "o que sabes sobre", "fala-me sobre"],
+    "ca-es": ["parla'm de", "què saps de"],
+    "gl-es": ["fálame de", "que sabes de"],
+    "eu-es": ["hitz egin iezadazu honi buruz", "zer dakizu honi buruz"],
 }
 
 for lang, phrases in PHRASES.items():

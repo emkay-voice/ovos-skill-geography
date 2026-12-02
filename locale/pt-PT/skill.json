@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-geography.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-geography",
+  "package_name": "ovos-skill-geography",
+  "pip_spec": "ovos-skill-geography",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Geografia",
+  "description": "Factos de geografia - capitais, continentes, fronteiras, área, moeda e línguas dos 194 estados membros da ONU. Totalmente offline.",
+  "examples": [
+    "qual é a capital da França",
+    "em que continente fica o Quénia",
+    "que países fazem fronteira com a Alemanha",
+    "qual é a área do Brasil",
+    "que moeda usa o Japão",
+    "fala-me do Afeganistão"
+  ],
+  "tags": [
+    "geography",
+    "reference",
+    "capitals",
+    "countries",
+    "information",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geography/main/icon.png"
+}
