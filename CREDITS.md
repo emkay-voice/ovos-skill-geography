@@ -56,6 +56,16 @@ even if fixed would require an internet connection and only supports
 English. This skill was built as a working, fully offline,
 multi-language alternative rather than a fix to that one.
 
+## Maps
+
+`data/map.json` - the country outlines and where the capitals are - is made
+by `tools/build_map.py` from [Natural Earth](https://www.naturalearthdata.com/)
+1:50m Admin 0 Countries and Populated Places (via
+[nvkelso/natural-earth-vector](https://github.com/nvkelso/natural-earth-vector)),
+which are in the **public domain**. The outlines are simplified, and only
+the outer coastlines are kept. Natural Earth draws borders as they are on
+the ground; that is not a statement about any disputed border.
+
 ## Population data
 
 Not included - figures go stale quickly and this skill doesn't

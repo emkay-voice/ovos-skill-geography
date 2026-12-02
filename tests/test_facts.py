@@ -15,6 +15,7 @@
 """Tests for the 6 facts intent handlers, en-us locale."""
 from unittest.mock import MagicMock
 
+
 def _cased(lang):
     """locale folder name for a lang tag: en-us -> en-US."""
     a, _, b = lang.partition("-")

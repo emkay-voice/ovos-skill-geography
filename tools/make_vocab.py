@@ -37,6 +37,7 @@ def _cased(lang):
     a, _, b = lang.partition("-")
     return f"{a}-{b.upper()}" if b else a
 
+
 # the phrases, without {country}; first written from the old about_country.intent
 PHRASES = {
     "da-dk": ["fortæl mig om", "hvad ved du om"],

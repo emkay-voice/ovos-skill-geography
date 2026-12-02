@@ -13,6 +13,7 @@ the browser, and works on any [OpenVoiceOS](https://openvoiceos.org).
 [![PyPI version](https://img.shields.io/pypi/v/ovos-skill-geography.svg)](https://pypi.org/project/ovos-skill-geography/)
 
 - [Facts](#facts)
+- [On a screen](#on-a-screen)
 - [Usage](#usage)
 - [A utility skill, not an educational one](#a-utility-skill-not-an-educational-one)
 - [Data sourcing and licensing](#data-sourcing-and-licensing)
@@ -35,6 +36,24 @@ the browser, and works on any [OpenVoiceOS](https://openvoiceos.org).
   (continent, capital, and borders together) - shares its
   sentence-builder with `ovos-skill-geography-practice`'s teach mode,
   see DEVELOPMENT.md.
+
+## On a screen
+
+With a screen (Emkay, a Mark II, any OVOS GUI) every answer shows the
+country on a map: its name on top, the country in blue among its
+neighbours and the capital as a dot. "What is the capital of France" names
+Paris on the map, "what continent is Kenya in" shows the world with Africa
+lit, "what countries border Germany" lights them, and the area, currency or
+languages are written under the map. A country too small to see (Monaco,
+Tuvalu) gets a ring around it.
+
+<p align="center"><img src="docs/maps.svg" width="900" alt="Five maps: France with Paris marked; the world with Africa lit and Kenya ringed; Germany in blue with its neighbours lit; Japan with its currency under it; Monaco ringed on the coast."></p>
+
+The maps are drawn by the skill (`maps.py`) from Natural Earth outlines
+bundled in `data/map.json` (public domain, about 160 kB) - nothing is
+fetched. Turn them off with the `show_pictures` setting.
+[ovos-skill-geography-practice](https://github.com/emkay-voice/ovos-skill-geography-practice)
+draws its quizzes with the same maps.
 
 ## Usage
 ```

@@ -47,6 +47,8 @@ from ovos_workshop.skills import OVOSSkill
 from ovos_workshop.decorators import intent_handler, common_query
 from ovos_workshop.intents import IntentBuilder
 
+from .maps import capital_point, country_map, data_uri, has_map, svg, text, world_map, BLUE, WHITE
+
 SKILL_ROOT = Path(__file__).resolve().parent
 DATA_DIR = SKILL_ROOT / "data"
 LOCALE_DIR = SKILL_ROOT / "locale"
@@ -316,10 +318,67 @@ def _match_cq_pattern(phrase, lang):
     return None, None
 
 
+def _km2(area, lang):
+    """An area as it is written in the language: 43,094 km² in English,
+    43.094 km² in Danish and most of Europe (thin space in French)."""
+    text = f"{round(area):,}"
+    base = lang.split("-")[0].lower()
+    if base == "fr":
+        text = text.replace(",", "\u202f")
+    elif base != "en":
+        text = text.replace(",", ".")
+    return f"{text} km²"
+
+
+def map_picture(cca3, kind="about", lang="en-us", caption=None):
+    """What an answer shows: the country's name on top and the country on a
+    map - with its capital as a dot (and named, for "capital"), the world
+    with its continent lit ("continent"), or its neighbours lit
+    ("borders"). `caption` goes under the map."""
+    name = country_name(cca3, lang)
+    if kind == "continent":
+        region = CORE_DATA[cca3]["region"]
+        body = world_map([c for c, d in CORE_DATA.items() if d["region"] == region], cca3)
+        caption = caption or region_name(region, lang)
+    elif kind == "borders":
+        body = country_map(cca3, also=CORE_DATA[cca3]["borders"], also_colour="#cfe9f8")
+    else:
+        body = country_map(cca3, capital=True)
+        if kind == "capital" and caption:
+            point = capital_point(cca3)
+            if point:
+                x, y = point
+                anchor = "start" if x < 250 else "end"
+                body += text(x + (14 if anchor == "start" else -14), y + 8, caption, 24, WHITE, anchor)
+            caption = None
+    body = text(200, 40, name, 30, BLUE, weight="bold") + body
+    if caption:
+        body += text(200, 376, caption, 26, WHITE)
+    return body
+
+
 class Geography(OVOSSkill):
     """Thin wrapper around the module-level lookup functions above -
     each handler just resolves the country slot and speaks a dialog.
     All the actual logic is in the reusable functions, not here."""
+
+    # -- the screen: the country on a map ----------------------------------
+
+    def _show_map(self, cca3, kind="about", caption=None):
+        """The country on a map while the answer is said (map_picture()).
+        Only with a screen and the show_pictures setting on (it is by
+        default)."""
+        try:
+            if not has_map(cca3) or not self.settings.get("show_pictures", True) or not self.gui.connected:
+                return
+            self.gui["title"] = country_name(cca3, self.lang)
+            self.gui["caption"] = ""
+            self.gui["fill"] = "PreserveAspectFit"
+            self.gui["background_color"] = "#000000"
+            self.gui["image"] = data_uri(svg(map_picture(cca3, kind, self.lang, caption)))
+            self.gui.show_page("SYSTEM_ImageFrame", override_idle=20)
+        except Exception as e:  # a map must never stop the answer
+            self.log.debug(f"no map: {e}")
 
     @common_query()
     def handle_common_query(self, phrase, lang):
@@ -366,6 +425,7 @@ class Geography(OVOSSkill):
             return
         name = country_name(cca3, self.lang)
         entry = capital_entry(cca3, self.lang)
+        self._show_map(cca3, "capital", entry["primary"] if entry else None)
         if entry and len(entry["all"]) > 1:
             self.speak_dialog("capital_of_multi", {"country": name, "capitals": ", ".join(entry["all"])})
         else:
@@ -379,6 +439,7 @@ class Geography(OVOSSkill):
             self.speak_dialog("country_not_understood", {"country": country_raw or ""})
             return
         name = country_name(cca3, self.lang)
+        self._show_map(cca3, "continent")
         self.speak_dialog("continent_of", {
             "country": name, "continent": region_name(CORE_DATA[cca3]["region"], self.lang)})
 
@@ -391,6 +452,7 @@ class Geography(OVOSSkill):
             return
         name = country_name(cca3, self.lang)
         borders = CORE_DATA[cca3]["borders"]
+        self._show_map(cca3, "borders")
         if not borders:
             self.speak_dialog("borders_of_none", {"country": name})
             return
@@ -406,6 +468,7 @@ class Geography(OVOSSkill):
             return
         name = country_name(cca3, self.lang)
         area = CORE_DATA[cca3].get("area")
+        self._show_map(cca3, caption=_km2(area, self.lang) if area else None)
         if area is None:
             self.speak_dialog("area_of_unknown", {"country": name})
             return
@@ -420,6 +483,7 @@ class Geography(OVOSSkill):
             return
         name = country_name(cca3, self.lang)
         currencies = currency_names_for(cca3, self.lang)
+        self._show_map(cca3, caption=", ".join(currencies) if currencies else None)
         if not currencies:
             self.speak_dialog("currency_of_unknown", {"country": name})
             return
@@ -434,6 +498,7 @@ class Geography(OVOSSkill):
             return
         name = country_name(cca3, self.lang)
         languages = language_names_for(cca3, self.lang)
+        self._show_map(cca3, caption=", ".join(languages) if languages else None)
         if not languages:
             self.speak_dialog("language_of_unknown", {"country": name})
             return
@@ -457,4 +522,5 @@ class Geography(OVOSSkill):
             self.speak_dialog("country_not_understood", {"country": country_raw or ""})
             return
         dialog_name, data = render_country_overview(cca3, self.lang)
+        self._show_map(cca3)
         self.speak_dialog(dialog_name, data)
