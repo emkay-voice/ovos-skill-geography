@@ -209,6 +209,62 @@ T["eu-ES"] = {
                             "zein moneta erabiltzen du Japonia herrialdeak"]},
 }
 
+# Swedish and Norwegian Bokmål: machine translated (emkay-voice/design#3), Norwegian
+# from the Danish
+T["sv-SE"] = {
+    "about_country.dialog": ["{country} ligger i {continent}, har huvudstaden {capital} och gränsar till {countries}"],
+    "about_country_no_borders.dialog": ["{country} ligger i {continent}, har huvudstaden {capital} och gränsar inte till något annat land"],
+    "area_of.dialog": ["{country} har en yta på {area} kvadratkilometer"],
+    "area_of.intent": ["hur stort är {country}", "vad är ytan på {country}"],
+    "area_of_unknown.dialog": ["jag har inga uppgifter om ytan för {country}"],
+    "borders_of.dialog": ["{country} gränsar till {countries}"],
+    "borders_of.intent": ["vilka länder gränsar till {country}", "vilka länder gränsar {country} till"],
+    "borders_of_none.dialog": ["{country} gränsar inte till något annat land"],
+    "capital_of.dialog": ["huvudstaden i {country} är {capital}"],
+    "capital_of.intent": ["vad är huvudstaden i {country}", "vad heter huvudstaden i {country}"],
+    "capital_of_multi.dialog": ["{country} har flera huvudstäder: {capitals}"],
+    "continent_of.dialog": ["{country} ligger i {continent}"],
+    "continent_of.intent": ["vilken kontinent ligger {country} i", "vilken världsdel ligger {country} i"],
+    "country_not_understood.dialog": ["jag känner inte till något land som heter {country}"],
+    "currency_of.dialog": ["valutan i {country} är {currencies}"],
+    "currency_of.intent": ["vilken valuta använder {country}", "vad är valutan i {country}"],
+    "currency_of_unknown.dialog": ["jag har inga uppgifter om valutan för {country}"],
+    "language_of.dialog": ["man talar {languages} i {country}"],
+    "language_of.intent": ["vilket språk talar man i {country}", "vilket språk talas i {country}"],
+    "language_of_unknown.dialog": ["jag har inga uppgifter om språket för {country}"],
+    "_skill": {"name": "Geografi",
+               "description": "Geografiska fakta – huvudstäder, kontinenter, gränser, yta, valuta och språk för FN:s 194 medlemsländer. Helt offline.",
+               "examples": ["vad är huvudstaden i Frankrike", "vilken kontinent ligger Kenya i",
+                            "vilka länder gränsar till Tyskland", "hur stort är Brasilien", "vilken valuta använder Japan"]},
+}
+
+T["nb-NO"] = {
+    "about_country.dialog": ["{country} ligger i {continent}, har hovedstaden {capital} og grenser til {countries}"],
+    "about_country_no_borders.dialog": ["{country} ligger i {continent}, har hovedstaden {capital} og grenser ikke til noe annet land"],
+    "area_of.dialog": ["{country} har et areal på {area} kvadratkilometer"],
+    "area_of.intent": ["hvor stort er {country}", "hva er arealet av {country}"],
+    "area_of_unknown.dialog": ["jeg har ikke arealdata for {country}"],
+    "borders_of.dialog": ["{country} grenser til {countries}"],
+    "borders_of.intent": ["hvilke land grenser til {country}", "hvilke land grenser {country} til"],
+    "borders_of_none.dialog": ["{country} grenser ikke til noe annet land"],
+    "capital_of.dialog": ["hovedstaden i {country} er {capital}"],
+    "capital_of.intent": ["hva er hovedstaden i {country}", "hva heter hovedstaden i {country}"],
+    "capital_of_multi.dialog": ["{country} har flere hovedsteder: {capitals}"],
+    "continent_of.dialog": ["{country} ligger i {continent}"],
+    "continent_of.intent": ["hvilket kontinent ligger {country} i", "hvilken verdensdel ligger {country} i"],
+    "country_not_understood.dialog": ["jeg kjenner ikke noe land som heter {country}"],
+    "currency_of.dialog": ["valutaen i {country} er {currencies}"],
+    "currency_of.intent": ["hvilken valuta bruker {country}", "hva er valutaen i {country}"],
+    "currency_of_unknown.dialog": ["jeg har ikke valutadata for {country}"],
+    "language_of.dialog": ["man snakker {languages} i {country}"],
+    "language_of.intent": ["hvilket språk snakker man i {country}", "hvilket språk snakkes i {country}"],
+    "language_of_unknown.dialog": ["jeg har ikke språkdata for {country}"],
+    "_skill": {"name": "Geografi",
+               "description": "Geografiske fakta – hovedsteder, kontinenter, grenser, areal, valuta og språk for FNs 194 medlemsland. Helt uten nett.",
+               "examples": ["hva er hovedstaden i Frankrike", "hvilket kontinent ligger Kenya i",
+                            "hvilke land grenser til Tyskland", "hvor stort er Brasil", "hvilken valuta bruker Japan"]},
+}
+
 # the "tell me about" phrases are in tools/make_vocab.py, which writes AboutCountry.voc
 
 

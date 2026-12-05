@@ -1,0 +1,14 @@
+{"utterance": "fortell meg om Danmark", "lang": "nb-NO", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "about_country", "machine_generated": true, "needs_manual": true}
+{"utterance": "hva vet du om Frankrike", "lang": "nb-NO", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "about_country", "machine_generated": true, "needs_manual": true}
+{"utterance": "hvor stort er Japan", "lang": "nb-NO", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "area_of", "machine_generated": true, "needs_manual": true}
+{"utterance": "hva er arealet av Brasil", "lang": "nb-NO", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "area_of", "machine_generated": true, "needs_manual": true}
+{"utterance": "hvilke land grenser til Kenya", "lang": "nb-NO", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "borders_of", "machine_generated": true, "needs_manual": true}
+{"utterance": "hvilke land grenser Canada til", "lang": "nb-NO", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "borders_of", "machine_generated": true, "needs_manual": true}
+{"utterance": "hva er hovedstaden i Tyskland", "lang": "nb-NO", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "capital_of", "machine_generated": true, "needs_manual": true}
+{"utterance": "hva heter hovedstaden i Australia", "lang": "nb-NO", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "capital_of", "machine_generated": true, "needs_manual": true}
+{"utterance": "hvilket kontinent ligger Danmark i", "lang": "nb-NO", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "continent_of", "machine_generated": true, "needs_manual": true}
+{"utterance": "hvilken verdensdel ligger Frankrike i", "lang": "nb-NO", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "continent_of", "machine_generated": true, "needs_manual": true}
+{"utterance": "hvilken valuta bruker Japan", "lang": "nb-NO", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "currency_of", "machine_generated": true, "needs_manual": true}
+{"utterance": "hva er valutaen i Brasil", "lang": "nb-NO", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "currency_of", "machine_generated": true, "needs_manual": true}
+{"utterance": "hvilket språk snakker man i Kenya", "lang": "nb-NO", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "language_of", "machine_generated": true, "needs_manual": true}
+{"utterance": "hvilket språk snakkes i Canada", "lang": "nb-NO", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "language_of", "machine_generated": true, "needs_manual": true}

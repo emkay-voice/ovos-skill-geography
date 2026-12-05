@@ -28,7 +28,7 @@ from babel import Locale
 REPO = Path(__file__).resolve().parents[1]
 
 # Emkay's languages besides English, and their CLDR locale
-CLDR_LOCALES = [("da-dk", "da"), ("de-de", "de"), ("fr-fr", "fr"), ("es-es", "es"), ("it-it", "it"), ("nl-nl", "nl"), ("pt-br", "pt"), ("pt-pt", "pt_PT"), ("ca-es", "ca"), ("gl-es", "gl"), ("eu-es", "eu")]
+CLDR_LOCALES = [("da-dk", "da"), ("de-de", "de"), ("fr-fr", "fr"), ("es-es", "es"), ("it-it", "it"), ("nl-nl", "nl"), ("pt-br", "pt"), ("pt-pt", "pt_PT"), ("ca-es", "ca"), ("gl-es", "gl"), ("eu-es", "eu"), ("sv-se", "sv"), ("nb-no", "nb")]
 LANGS = ["en-us"] + [lang for lang, _ in CLDR_LOCALES]
 
 
@@ -179,6 +179,9 @@ REGION_NAMES.update({
     "ca-es": {"Africa": "Àfrica", "Americas": "Amèrica", "Asia": "Àsia", "Europe": "Europa", "Oceania": "Oceania"},
     "gl-es": {"Africa": "África", "Americas": "América", "Asia": "Asia", "Europe": "Europa", "Oceania": "Oceanía"},
     "eu-es": {"Africa": "Afrika", "Americas": "Amerika", "Asia": "Asia", "Europe": "Europa", "Oceania": "Ozeania"},
+    # Swedish and Norwegian Bokmål: machine translated (emkay-voice/design#3)
+    "sv-se": {"Africa": "Afrika", "Americas": "Amerika", "Asia": "Asien", "Europe": "Europa", "Oceania": "Oceanien"},
+    "nb-no": {"Africa": "Afrika", "Americas": "Amerika", "Asia": "Asia", "Europe": "Europa", "Oceania": "Oseania"},
 })
 
 
@@ -244,6 +247,30 @@ SUBREGION_NAMES["eu-es"] = _subregions(
              "southern": "Hegoaldeko", "south": "Hegoaldeko", "west": "Mendebaldeko"},
      "cont": {"Asia": "Asia", "Europe": "Europa", "Africa": "Afrika"}})
 SUBREGION_NAMES["eu-es"]["Southern Africa"] = "Afrika hegoaldea"
+# Swedish and Norwegian, like Danish: "Southern Africa" is not "Sydafrika"/"Sør-Afrika",
+# the country South Africa
+SUBREGION_NAMES["sv-se"] = {
+    "Australia and New Zealand": "Australien och Nya Zeeland", "Caribbean": "Karibien",
+    "Central America": "Centralamerika", "Central Asia": "Centralasien", "Central Europe": "Centraleuropa",
+    "Eastern Africa": "Östafrika", "Eastern Asia": "Östasien", "Eastern Europe": "Östeuropa",
+    "Melanesia": "Melanesien", "Micronesia": "Mikronesien", "Middle Africa": "Centralafrika",
+    "North America": "Nordamerika", "Northern Africa": "Nordafrika", "Northern Europe": "Nordeuropa",
+    "Polynesia": "Polynesien", "South America": "Sydamerika", "South-Eastern Asia": "Sydostasien",
+    "Southeast Europe": "Sydosteuropa", "Southern Africa": "södra Afrika", "Southern Asia": "Sydasien",
+    "Southern Europe": "Sydeuropa", "Western Africa": "Västafrika", "Western Asia": "Västasien",
+    "Western Europe": "Västeuropa",
+}
+SUBREGION_NAMES["nb-no"] = {
+    "Australia and New Zealand": "Australia og New Zealand", "Caribbean": "Karibia",
+    "Central America": "Mellom-Amerika", "Central Asia": "Sentral-Asia", "Central Europe": "Sentral-Europa",
+    "Eastern Africa": "Øst-Afrika", "Eastern Asia": "Øst-Asia", "Eastern Europe": "Øst-Europa",
+    "Melanesia": "Melanesia", "Micronesia": "Mikronesia", "Middle Africa": "Sentral-Afrika",
+    "North America": "Nord-Amerika", "Northern Africa": "Nord-Afrika", "Northern Europe": "Nord-Europa",
+    "Polynesia": "Polynesia", "South America": "Sør-Amerika", "South-Eastern Asia": "Sørøst-Asia",
+    "Southeast Europe": "Sørøst-Europa", "Southern Africa": "det sørlige Afrika", "Southern Asia": "Sør-Asia",
+    "Southern Europe": "Sør-Europa", "Western Africa": "Vest-Afrika", "Western Asia": "Vest-Asia",
+    "Western Europe": "Vest-Europa",
+}
 
 for lang in LANGS:
     with open(f"{REPO}/locale/{_cased(lang)}/region_names.json", "w", encoding="utf-8") as f:
@@ -358,6 +385,22 @@ CAPITAL_OVERRIDES["eu-es"] = {
     "IRQ": "Bagdad", "CUB": "Habana", "CHE": "Berna", "DEU": "Berlin", "GBR": "Londres", "FRA": "Paris",
     "ESP": "Madril", "MEX": "Mexiko Hiria", "USA": "Washington", "JPN": "Tokio", "KOR": "Seul",
     "IND": "New Delhi", "SGP": "Singapur", "SAU": "Riad", "ISR": "Jerusalem", "SYR": "Damasko",
+}
+CAPITAL_OVERRIDES["sv-se"] = {
+    "RUS": "Moskva", "POL": "Warszawa", "AUT": "Wien", "CZE": "Prag", "GRC": "Aten", "EGY": "Kairo",
+    "PRT": "Lissabon", "ITA": "Rom", "ROU": "Bukarest", "BEL": "Bryssel", "SRB": "Belgrad", "UKR": "Kiev",
+    "CHN": "Peking", "DNK": "Köpenhamn", "BRA": "Brasília", "COL": "Bogotá", "DZA": "Alger",
+    "ETH": "Addis Abeba", "IRN": "Teheran", "IRQ": "Bagdad", "CUB": "Havanna", "PRY": "Asunción",
+    "FIN": "Helsingfors", "MEX": "Mexico City", "USA": "Washington, D.C.", "SAU": "Riyadh",
+    "MNG": "Ulaanbaatar", "IND": "New Delhi",
+}
+CAPITAL_OVERRIDES["nb-no"] = {
+    "RUS": "Moskva", "POL": "Warszawa", "AUT": "Wien", "CZE": "Praha", "GRC": "Athen", "EGY": "Kairo",
+    "PRT": "Lisboa", "ITA": "Roma", "ROU": "Bucuresti", "BEL": "Brussel", "SRB": "Beograd", "UKR": "Kyiv",
+    "CHN": "Beijing", "DNK": "København", "BRA": "Brasília", "COL": "Bogotá", "DZA": "Alger",
+    "ETH": "Addis Abeba", "IRN": "Teheran", "IRQ": "Bagdad", "CUB": "Havanna", "PRY": "Asunción",
+    "FIN": "Helsingfors", "MEX": "Mexico by", "USA": "Washington, D.C.", "SAU": "Riyadh",
+    "MNG": "Ulaanbaatar", "IND": "New Delhi",
 }
 
 for lang in LANGS:

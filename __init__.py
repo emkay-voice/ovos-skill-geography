@@ -349,6 +349,22 @@ CQ_PATTERNS = {
         ("fálame de ", "", "about"),
         ("que sabes de ", "", "about"),
     ],
+    "sv-se": [
+        ("vad är huvudstaden i ", "", "capital"),
+        ("vad heter huvudstaden i ", "", "capital"),
+        ("vilken kontinent ligger ", " i", "continent"),
+        ("vilken världsdel ligger ", " i", "continent"),
+        ("berätta om ", "", "about"),
+        ("vad vet du om ", "", "about"),
+    ],
+    "nb-no": [
+        ("hva er hovedstaden i ", "", "capital"),
+        ("hva heter hovedstaden i ", "", "capital"),
+        ("hvilket kontinent ligger ", " i", "continent"),
+        ("hvilken verdensdel ligger ", " i", "continent"),
+        ("fortell meg om ", "", "about"),
+        ("hva vet du om ", "", "about"),
+    ],
 }
 
 
