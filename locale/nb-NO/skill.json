@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-skill-geography.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-geography",
+  "package_name": "ovos-skill-geography",
+  "pip_spec": "ovos-skill-geography",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Geografi",
+  "description": "Geografiske fakta – hovedsteder, kontinenter, grenser, areal, valuta og språk for FNs 194 medlemsland. Helt uten nett.",
+  "examples": [
+    "hva er hovedstaden i Frankrike",
+    "hvilket kontinent ligger Kenya i",
+    "hvilke land grenser til Tyskland",
+    "hvor stort er Brasil",
+    "hvilken valuta bruker Japan"
+  ],
+  "tags": [
+    "geography",
+    "reference",
+    "capitals",
+    "countries",
+    "information",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-geography/main/icon.png"
+}

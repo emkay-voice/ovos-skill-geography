@@ -1,0 +1,10 @@
+{
+  "Africa": "Afrika",
+  "Americas": "Amerika",
+  "Asia": "Asia",
+  "Europe": "Europa",
+  "Oceania": "Oseania",
+  "_notes": [
+    "region name -> localized form. Hand-translated (only 5 regions)."
+  ]
+}

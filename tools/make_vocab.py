@@ -53,6 +53,8 @@ PHRASES = {
     "ca-es": ["parla'm de", "què saps de"],
     "gl-es": ["fálame de", "que sabes de"],
     "eu-es": ["hitz egin iezadazu honi buruz", "zer dakizu honi buruz"],
+    "sv-se": ["berätta om", "vad vet du om"],
+    "nb-no": ["fortell meg om", "hva vet du om"],
 }
 
 for lang, phrases in PHRASES.items():
