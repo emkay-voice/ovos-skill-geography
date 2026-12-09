@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-geography"
-version = "0.1.1"
+version = "0.1.2"
 description = "Geography facts - capitals, continents, borders, area, currency, and language for 194 UN member states. Fully offline."
 readme = "README.md"
 license = {text = "Apache-2.0"}

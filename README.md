@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#DB4062' width='50' height='50' style='vertical-align:bottom'/> Geography
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-geography/main/icon.png' card_color='#DB4062' width='50' height='50' style='vertical-align:bottom'/> Geography
 
 Geography facts for the 194 independent UN member states - capital,
 continent/region, land borders, area, currency, and official
@@ -48,7 +48,7 @@ lit, "what countries border Germany" lights them, and the area, currency or
 languages are written under the map. A country too small to see (Monaco,
 Tuvalu) gets a ring around it.
 
-<p align="center"><img src="docs/maps.svg" width="900" alt="Five maps: France with Paris marked; the world with Africa lit and Kenya ringed; Germany in blue with its neighbours lit; Japan with its currency under it; Monaco ringed on the coast."></p>
+<p align="center"><img src="https://raw.githubusercontent.com/emkay-voice/ovos-skill-geography/main/docs/maps.svg" width="900" alt="Five maps: France with Paris marked; the world with Africa lit and Kenya ringed; Germany in blue with its neighbours lit; Japan with its currency under it; Monaco ringed on the coast."></p>
 
 The maps are drawn by the skill (`maps.py`) from Natural Earth outlines
 bundled in `data/map.json` (public domain, about 160 kB) - nothing is
@@ -98,7 +98,7 @@ Country/capital/region/border/area/currency/language data from
 currency/language names in da/de/fr/es come from Unicode CLDR (via
 Babel + pycountry, used only as one-off data-generation tools, not
 runtime dependencies). Region/subregion names are hand-translated.
-**Full attribution and licensing details: [CREDITS.md](CREDITS.md)**,
+**Full attribution and licensing details: [CREDITS.md](https://github.com/emkay-voice/ovos-skill-geography/blob/main/CREDITS.md)**,
 including a note on a similar prior skill
 ([OVOSHatchery/ovos-skill-countries](https://github.com/OVOSHatchery/ovos-skill-countries))
 that doesn't work today (dead API since 2021) and why this is a
@@ -126,7 +126,7 @@ pip install ovos-skill-geography
 
 ## Development
 
-See [DEVELOPMENT.md](DEVELOPMENT.md).
+See [DEVELOPMENT.md](https://github.com/emkay-voice/ovos-skill-geography/blob/main/DEVELOPMENT.md).
 
 ## Category
 **Information**
