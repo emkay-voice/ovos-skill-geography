@@ -1,0 +1,5 @@
+{"utterance": "hoe groot is Brazilië", "lang": "nl-NL", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "area_of.intent", "machine_generated": true}
+{"utterance": "welke landen grenzen aan Duitsland", "lang": "nl-NL", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "borders_of.intent", "machine_generated": true}
+{"utterance": "wat is de hoofdstad van Frankrijk", "lang": "nl-NL", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "capital_of.intent", "machine_generated": true}
+{"utterance": "in welk werelddeel ligt Kenia", "lang": "nl-NL", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "continent_of.intent", "machine_generated": true}
+{"utterance": "welke munt gebruikt Japan", "lang": "nl-NL", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "currency_of.intent", "machine_generated": true}

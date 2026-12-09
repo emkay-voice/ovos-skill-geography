@@ -1,0 +1,4 @@
+{"utterance": "quanto è grande il Brasile", "lang": "it-IT", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "area_of.intent", "machine_generated": true}
+{"utterance": "quali paesi confinano con la Germania", "lang": "it-IT", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "borders_of.intent", "machine_generated": true}
+{"utterance": "in quale continente si trova il Kenya", "lang": "it-IT", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "continent_of.intent", "machine_generated": true}
+{"utterance": "quale valuta usa il Giappone", "lang": "it-IT", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "currency_of.intent", "machine_generated": true}

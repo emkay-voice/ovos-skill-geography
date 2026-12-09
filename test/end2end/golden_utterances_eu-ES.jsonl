@@ -1,0 +1,5 @@
+{"utterance": "zein handia da Brasil", "lang": "eu-ES", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "area_of.intent", "machine_generated": true}
+{"utterance": "zein herrialderekin du muga Alemania herrialdeak", "lang": "eu-ES", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "borders_of.intent", "machine_generated": true}
+{"utterance": "zein da Frantzia herrialdearen hiriburua", "lang": "eu-ES", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "capital_of.intent", "machine_generated": true}
+{"utterance": "zein kontinentetan dago Kenya", "lang": "eu-ES", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "continent_of.intent", "machine_generated": true}
+{"utterance": "zein moneta erabiltzen du Japonia herrialdeak", "lang": "eu-ES", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "currency_of.intent", "machine_generated": true}

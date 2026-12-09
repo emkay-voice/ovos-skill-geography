@@ -1,0 +1,5 @@
+{"utterance": "que gran és el Brasil", "lang": "ca-ES", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "area_of.intent", "machine_generated": true}
+{"utterance": "quins països fan frontera amb Alemanya", "lang": "ca-ES", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "borders_of.intent", "machine_generated": true}
+{"utterance": "quina és la capital de França", "lang": "ca-ES", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "capital_of.intent", "machine_generated": true}
+{"utterance": "a quin continent és Kenya", "lang": "ca-ES", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "continent_of.intent", "machine_generated": true}
+{"utterance": "quina moneda fa servir el Japó", "lang": "ca-ES", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "currency_of.intent", "machine_generated": true}

@@ -1,0 +1,5 @@
+{"utterance": "que grande é o Brasil", "lang": "gl-ES", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "area_of.intent", "machine_generated": true}
+{"utterance": "que países fan fronteira con Alemaña", "lang": "gl-ES", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "borders_of.intent", "machine_generated": true}
+{"utterance": "cal é a capital de Francia", "lang": "gl-ES", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "capital_of.intent", "machine_generated": true}
+{"utterance": "en que continente está Kenya", "lang": "gl-ES", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "continent_of.intent", "machine_generated": true}
+{"utterance": "que moeda usa Xapón", "lang": "gl-ES", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "currency_of.intent", "machine_generated": true}

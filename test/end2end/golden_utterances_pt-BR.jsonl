@@ -1,0 +1,4 @@
+{"utterance": "que países fazem fronteira com a Alemanha", "lang": "pt-BR", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "borders_of.intent", "machine_generated": true}
+{"utterance": "qual é a capital da França", "lang": "pt-BR", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "capital_of.intent", "machine_generated": true}
+{"utterance": "em que continente fica o Quênia", "lang": "pt-BR", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "continent_of.intent", "machine_generated": true}
+{"utterance": "que moeda usa o Japão", "lang": "pt-BR", "skill_id": "ovos-skill-geography.emkay-voice", "intent_label": "currency_of.intent", "machine_generated": true}
