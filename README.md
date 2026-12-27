@@ -119,6 +119,25 @@ fresh build rather than a fix to that one.
   all (see CREDITS.md).
 - **Scope is 194 independent UN member states only.**
 
+## Without the control panel
+
+The settings are in `~/.config/mycroft/skills/ovos-skill-geography.emkay-voice/settings.json`:
+
+| Setting | Default | What it does |
+|---|---|---|
+| `show_pictures` | `true` | Show pictures on the screen |
+
+For example, with the maps turned off:
+
+```json
+{
+  "show_pictures": false
+}
+```
+
+OpenVoiceOS makes the file the first time the skill runs: add your line inside its `{ }` and keep
+the rest. Changes work at once.
+
 ## Install
 ```bash
 pip install ovos-skill-geography
